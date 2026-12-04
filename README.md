@@ -133,6 +133,20 @@ https://open.substack.com/pub/karozieminski/p/critical-ai-literacy-product-think
 * [Instantly Fix 401 Errors](https://karozieminski.substack.com/p/vibecoding-prompts-instantly-fix) - An Automated Debug Loop That Runs 30+ Checks and Finds Root Cause
 
 
+### Product design skills for ChatGPT Work
+
+- [Turn a Design System into Build Rules](https://karozieminski.substack.com/p/design-system-build-rules-chatgpt-work-skill) · Turn a design system into build rules with ChatGPT Work. Trace tokens, component variants, states, and exceptions to sources in a rule file builders can use.
+- [Give a Design Agent Product Context](https://karozieminski.substack.com/p/product-context-for-ai-design-chatgpt-work-skill) · Turn briefs, research and current product behavior into a source-linked design context file in ChatGPT Work, with implications and open questions.
+- [Map Task Branches and Recovery](https://karozieminski.substack.com/p/map-user-task-branches-and-recovery-chatgpt-work-skill) · Build a user flow map in ChatGPT Work that traces permissions, decisions and failure recovery from each entry point to a meaningful outcome.
+- [Write the Words on the Screen](https://karozieminski.substack.com/p/write-ux-microcopy-for-ui-states-chatgpt-work-skill) · Draft ready-to-use UX microcopy in ChatGPT Work for controls, instructions, errors and confirmations, with triggers and integration notes.
+- [Specify What Happens in Each UI State](https://karozieminski.substack.com/p/specify-interface-states-and-recovery-chatgpt-work-skill) · Specify a UI state matrix in ChatGPT Work with entry triggers, visible feedback, available actions, retained data and recovery behavior.
+- [Choose the Smallest Prototype Worth Testing](https://karozieminski.substack.com/p/scope-a-testable-product-prototype-chatgpt-work-skill) · Create a prototype testing brief in ChatGPT Work that ties one product decision to a realistic task, minimum fidelity and interpretable evidence.
+- [Plan the Interactive Prototype Build](https://karozieminski.substack.com/p/plan-an-interactive-prototype-build-chatgpt-work-skill) · Convert a scoped experiment into a ChatGPT Work prototype build plan with ordered interactions, fixture data, reset behavior and a smoke test.
+- [Check the Prototype Before Sharing](https://karozieminski.substack.com/p/chatgpt-skill-check-prototype-readiness-before-sharing) · Use a prototype QA checklist in ChatGPT Work to check reviewer access, the critical task, and reset behavior. Get blockers and review instructions.
+- [Find and Retest Accessibility Barriers](https://karozieminski.substack.com/p/chatgpt-skill-audit-interface-accessibility) · Audit web screens or flows in ChatGPT Work against WCAG 2.2. Get scoped findings with criterion references, fixes, evidence gaps, and manual retest steps.
+- [Specify the Behavior Behind the Screens](https://karozieminski.substack.com/p/chatgpt-skill-design-to-development-handoff-spec) · Turn approved screens into an engineering handoff in ChatGPT Work, with interaction contracts, recovery behavior and testable acceptance cases.
+- [Document Changes to Shared Components](https://karozieminski.substack.com/p/chatgpt-skill-design-system-component-release-notes) · Compare component revisions in ChatGPT Work and write release notes covering compatibility, migration steps and checks for affected consumers.
+
 ---
 ## Top Guides & Tutorials
 
