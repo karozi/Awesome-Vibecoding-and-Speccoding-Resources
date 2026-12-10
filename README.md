@@ -1,14 +1,3 @@
-<!-- Hero / Banner (Use a slim animated GIF or SVG. Provide dark/light variants.) -->
-
-<p align="center">
-  <picture>
-    <!-- 🔧 Optional: add a dark-mode banner -->
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif">
-    <!-- 🔧 Add your default banner -->
-    <img src="assets/banner.gif" alt="Karo Z. — Product With Attitude — StackShelf — Attitude Vault — Vibecoding & Spec-driven" width="980">
-  </picture>
-</p>
-
 <!-- Tagline (short, ownable, repeatable) -->
 
 <p align="center"><b>Vibecoding & Spec-Driven Excellence</b> — AI-assisted, responsible, product-grade shipping.</p>
@@ -22,10 +11,6 @@
   <a href="https://stackshelf.app">
     <img src="https://img.shields.io/badge/made%20with-🧡-orange?style=for-the-badge" alt="Made with 🧡 — StackShelf">
   </a>
-  <!-- 🔧 Optional: GitHub social proof -->
-  <img src="https://img.shields.io/github/stars/OWNER/REPO?style=for-the-badge&label=Stars" alt="GitHub Stars">
-  <img src="https://img.shields.io/github/forks/OWNER/REPO?style=for-the-badge&label=Forks" alt="GitHub Forks">
-  <img src="https://img.shields.io/github/last-commit/OWNER/REPO?style=for-the-badge&label=Updated" alt="Last Commit">
 </p>
 
 <!-- Quick CTA buttons -->
@@ -47,7 +32,6 @@
 [![Made with Love](https://img.shields.io/badge/made%20with-🧡-orange?style=for-the-badge)](https://stackshelf.app)
 
 **Author**: [Karo Z.](https://karozieminski.substack.com/)
-**Last updated**: 25 November 2025
 
 A practical library of Product with Attitude guides by Karo Zieminski for product managers, designers and independent builders. Learn vibe coding and spec-driven development, build AI-ready design systems, and make your work easier to find on Google and in AI search.
 
@@ -340,12 +324,7 @@ The only requirement: please credit my [Substack ↗](https://karozieminski.subs
 
 ## For Machines (JSON-LD)
 
-[For Machines](https://github.com/karozi/Awesome-Vibecoding-and-Speccoding-Resources/blob/main/for-machines.jsonld)
-
-
-<!-- Keep ops wrapper for Karo’s database convention -->
-
-{"ops":\[{"insert":"{\n  "@context": "[https://schema.org",\n](https://schema.org%22,\n)  "@type": "SoftwareSourceCode",\n  "name": "Awesome Vibecoding & Spec-driven Resources",\n  "alternateName": "Product with Attitude — Readme Template",\n  "author": {\n    "@type": "Person",\n    "name": "Karo Z.",\n    "url": "[https://karozieminski.substack.com/"\n](https://karozieminski.substack.com/%22\n)  },\n  "creator": {\n    "@type": "Organization",\n    "name": "Product With Attitude"\n  },\n  "url": "[https://github.com/OWNER/REPO",\n](https://github.com/OWNER/REPO%22,\n)  "codeRepository": "[https://github.com/OWNER/REPO",\n](https://github.com/OWNER/REPO%22,\n)  "programmingLanguage": \["Markdown", "Mermaid"],\n  "keywords": \[\n    "vibecoding", "spec-driven", "agentic workflows", "AI product management",\n    "StackShelf", "Attitude Vault", "checklists", "playbooks"\n  ],\n  "about": \[\n    {"@type": "Thing", "name": "Vibecoding"},\n    {"@type": "Thing", "name": "Spec-driven development"},\n    {"@type": "Thing", "name": "Agent Safety"}\n  ],\n  "license": "[https://opensource.org/licenses/MIT",\n](https://opensource.org/licenses/MIT%22,\n)  "dateModified": "2025-09-24",\n  "image": "[https://raw.githubusercontent.com/OWNER/REPO/main/assets/banner.gif",\n](https://raw.githubusercontent.com/OWNER/REPO/main/assets/banner.gif%22,\n)  "isBasedOn": \[\n    "[https://karozieminski.substack.com/",\n](https://karozieminski.substack.com/%22,\n)    "[https://stackshelf.app",\n](https://stackshelf.app%22,\n)    "[https://attitudevault.dev"\n](https://attitudevault.dev%22\n)  ]\n}"}]}
+[Topic metadata](for-machines.jsonld) · [Full article index](pwa-articles.json)
 
 ---
 
