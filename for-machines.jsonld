@@ -31,7 +31,6 @@
       "publisher": {
         "@id": "https://karozieminski.substack.com/#organization"
       },
-      "image": "https://raw.githubusercontent.com/karozi/Awesome-Vibecoding-and-Speccoding-Resources/main/assets/banner.gif",
       "keywords": [
         "vibecoding",
         "speccoding",
@@ -62,7 +61,7 @@
           "inDefinedTermSet": {
             "@id": "https://github.com/karozi/Awesome-Vibecoding-and-Speccoding-Resources#terminology"
           },
-          "sameAs": "https://www.wikidata.org/entity/Q169890"
+          "sameAs": "https://www.wikidata.org/entity/Q133150082"
         },
         {
           "@type": "DefinedTerm",
@@ -71,8 +70,7 @@
           "description": "Context-first vibecoding, a more structured approach to vibecoding, where context engineering, detailed rule sets, and product specs act as blueprints for AI",
           "inDefinedTermSet": {
             "@id": "https://github.com/karozi/Awesome-Vibecoding-and-Speccoding-Resources#terminology"
-          },
-          "sameAs": "https://www.wikidata.org/entity/Q1150070"
+          }
         },
         {
           "@type": "DefinedTerm",
@@ -248,7 +246,6 @@
       "@id": "https://karozieminski.substack.com/#organization",
       "name": "Product With Attitude",
       "url": "https://karozieminski.substack.com/",
-      "logo": "https://raw.githubusercontent.com/karozi/Awesome-Vibecoding-and-Speccoding-Resources/main/assets/banner.gif",
       "sameAs": [
         "https://karozieminski.substack.com/",
         "https://github.com/karozi",
