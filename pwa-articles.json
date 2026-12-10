@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "publisher": "Product with Attitude",
+  "author": "Karo Zieminski",
+  "source": "https://karozieminski.substack.com/",
+  "description": "A practical library of Product with Attitude guides by Karo Zieminski for product managers, designers and independent builders. Learn vibe coding and spec-driven development, build AI-ready design systems, and make your work easier to find on Google and in AI search.",
+  "collections": {
+    "building": {
+      "label": "Build with AI",
+      "url": "https://karozieminski.substack.com/s/build-with-attitude",
+      "description": "Build AI products with vibe coding and spec-driven development. Find practical guides on prototyping, product requirements, coding agents and what builders learned by shipping."
+    },
+    "design": {
+      "label": "Design with AI",
+      "url": "https://karozieminski.substack.com/t/design",
+      "description": "Find AI-ready design systems, UI patterns, visual inspiration, prototype checks and Substack cover templates. Start with the bookmarks guide if you need better references before you design."
+    },
+    "seo": {
+      "label": "AI SEO",
+      "url": "https://karozieminski.substack.com/s/ai-seo",
+      "description": "Find original AI search experiments and practical SEO guides for Substack writers. Learn what to test for Google discovery, AI Overviews and citations in AI answers."
+    }
+  },
+  "entries": [
+    {
+      "title": "How and Why to Build Your Design System With ChatGPT Work",
+      "url": "https://karozieminski.substack.com/p/chatgpt-work-design-system",
+      "type": "post",
+      "publishedAt": "2026-12-03T10:30:53.606Z",
+      "collections": [
+        "building",
+        "design"
+      ],
+      "description": "Build an AI-ready design system with ChatGPT Work, no code: three-layer design tokens, component states, WCAG 2.2 AA, an HTML preview, and a…"
+    },
+    {
+      "title": "What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer",
+      "url": "https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks",
+      "type": "post",
+      "publishedAt": "2026-11-30T09:57:00.146Z",
+      "collections": [
+        "design"
+      ],
+      "description": "A curated list of design inspiration websites for builders and writers, covering web design, book covers, illustration, film, animation and games.",
+      "featured": true
+    },
+    {
+      "title": "AI SEO: I Ran 6 Reddit Experiments Over 18 Months. Here's What Worked.",
+      "url": "https://karozieminski.substack.com/p/reddit-ai-seo-substack-citation-test",
+      "type": "post",
+      "publishedAt": "2026-11-05T12:03:48.934Z",
+      "collections": [
+        "seo"
+      ],
+      "description": "Reddit dominates AI search citations. The Substack-to-Reddit citation test, canary lines, and the results behind 192 AI-attributed subscribers."
+    },
+    {
+      "title": "OpenAI Dots Might Be the Biggest Deal for AI Beginners Since ChatGPT Itself.",
+      "url": "https://karozieminski.substack.com/p/openai-dots-friction-dividend",
+      "type": "post",
+      "publishedAt": "2026-10-29T06:54:11.873Z",
+      "collections": [
+        "design"
+      ],
+      "description": "OpenAI Dots make AI agents feel easy for beginners. But they hide their reasoning, and that might get in the way of learning.…"
+    },
+    {
+      "title": "30 Creators Tested What Claude Opus 5.5 Can Do with One Vague Prompt",
+      "url": "https://karozieminski.substack.com/p/claude-opus-5-5-one-prompt-video-test",
+      "type": "post",
+      "publishedAt": "2026-10-09T04:41:00.978Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Twenty-one writers gave Claude Opus 5.5 one vague prompt to make a video. Scores ranged 0 to 10, median 6/10. The full results…"
+    },
+    {
+      "title": "Get AI Recommended. AI Search Brought Me 51 Subscribers in 60 Days. And It Wasn’t LLMs.txt.",
+      "url": "https://karozieminski.substack.com/p/get-cited-ai-search-google-ai-overviews",
+      "type": "post",
+      "publishedAt": "2026-09-11T11:04:00.297Z",
+      "collections": [
+        "seo"
+      ],
+      "description": "How I get cited in Google AI Overviews, Perplexity and Claude, why llms.txt isn’t the answer, and what drives AI-attributed subscribers and revenue."
+    },
+    {
+      "title": "Weekly Long-Tail Question Prompt for AI Search Visibility",
+      "url": "https://karozieminski.substack.com/p/weekly-long-tail-question-prompt-ai-search-visibility",
+      "type": "post",
+      "publishedAt": "2026-09-10T12:34:45.695Z",
+      "collections": [
+        "seo"
+      ],
+      "description": "Use this weekly prompt in ChatGPT, Claude Cowork, or Perplexity to find long-tail questions, generate content ideas, and improve AI search visibility."
+    },
+    {
+      "title": "Start Here: Substack SEO and AI Search Hub",
+      "url": "https://karozieminski.substack.com/p/substack-seo-ai-search-start-here",
+      "type": "post",
+      "publishedAt": "2026-09-09T13:04:00.956Z",
+      "collections": [
+        "seo"
+      ],
+      "description": "A reading route for Substack writers who want their existing articles to reach new readers through Google and AI answers."
+    },
+    {
+      "title": "Kimi K3: I Designed One Newsletter Hero in 11 Stunning Ways",
+      "url": "https://karozieminski.substack.com/p/kimi-k3-ai-website-design-styles",
+      "type": "post",
+      "publishedAt": "2026-08-25T06:19:55.423Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Kimi K3 design experiment: I rebuilt one newsletter hero in 11 AI website design styles and share the prompts, code and visual prompt…"
+    },
+    {
+      "title": "Google Analytics 4 Cluing Agent Instructions + Daily GA4 Analysis Prompt",
+      "url": "https://karozieminski.substack.com/p/google-analytics-4-ga4-cluing-agent-instructions-daily-analysis",
+      "type": "post",
+      "publishedAt": "2026-08-01T11:58:00.993Z",
+      "collections": [
+        "seo"
+      ],
+      "description": "Copy these Google Analytics 4 Cluing agent instructions to analyze GA4 traffic, engagement, conversions, anomalies, landing pages, channels, and daily performance."
+    },
+    {
+      "title": "1 Community, 164 builders, 100 methods, Y Combinator, and OpenAI Build Week 2026.",
+      "url": "https://karozieminski.substack.com/p/ai-builder-community-showcase-july-2026",
+      "type": "post",
+      "publishedAt": "2026-07-27T15:24:10.808Z",
+      "collections": [
+        "building",
+        "design"
+      ],
+      "description": "24 real AI builds from the Product with Attitude community — MCP servers, a YC-backed voice agent, Substack apps, and open calls for…"
+    },
+    {
+      "title": "Don’t Deploy Another AI-built App Without Monitoring Its Dependencies",
+      "url": "https://karozieminski.substack.com/p/tanstack-npm-supply-chain-attack-security-guide-ai-builders",
+      "type": "post",
+      "publishedAt": "2026-07-19T06:38:17.472Z",
+      "collections": [
+        "building"
+      ],
+      "description": "This attack passed all checks designed to stop it. Farida Khalaf shares a practical system for catching it the biggest security mistake AI-assisted…"
+    },
+    {
+      "title": "What Substack Doesn't Tell You About Cover Images",
+      "url": "https://karozieminski.substack.com/p/substack-cover-image-dimensions-safe-zone",
+      "type": "post",
+      "publishedAt": "2026-07-04T11:42:12.224Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Substack cover image dimensions are 1200×630 px, but it's cropped 9 ways. Here's the center 345×195 safe zone plus a ChatGPT Images 2.0…"
+    },
+    {
+      "title": "So, Are You Really Vibe Coding? The 2026 Definition, Lexicon, and Decision Framework",
+      "url": "https://karozieminski.substack.com/p/vibe-coding-2026-definition-ai-development-lexicon",
+      "type": "post",
+      "publishedAt": "2026-06-26T10:00:42.359Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Vibe coding in 2026 is a spectrum, not one workflow. The updated definition, full AI dev lexicon, and a 5-question framework for structuring…"
+    },
+    {
+      "title": "The Pre-Build Interrogation Prompt",
+      "url": "https://karozieminski.substack.com/p/pre-build-interrogation-prompt",
+      "type": "post",
+      "publishedAt": "2026-06-26T10:00:22.888Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Use this pre-build interrogation prompt before asking an AI coding agent to write code. Clarify requirements, assumptions, edge cases, risks, tests, and build…"
+    },
+    {
+      "title": "Claude Skills: Editorial Minimalist UI System",
+      "url": "https://karozieminski.substack.com/p/claude-skills-editorial-minimalist",
+      "type": "post",
+      "publishedAt": "2026-06-09T14:24:32.652Z",
+      "collections": [
+        "design"
+      ],
+      "description": "A practical AI design skill for calm, premium product interfaces using typography, warm monochrome color, whitespace, flat cards, and specific copy."
+    },
+    {
+      "title": "12 AI Projects Built by the PwA Community",
+      "url": "https://karozieminski.substack.com/p/build-with-ai-2026-community-builder-showcase",
+      "type": "post",
+      "publishedAt": "2026-06-03T05:17:16.861Z",
+      "collections": [
+        "building",
+        "design"
+      ],
+      "description": "Non-technical? You can still build with AI. 12 community-built tools show what real builders ship in 2026, and how you can start this…"
+    },
+    {
+      "title": "Figma Template: Substack Cover Image Safe Zone Template (1200×630 → 345×195)",
+      "url": "https://karozieminski.substack.com/p/substack-cover-image-safe-zone-figma-template",
+      "type": "post",
+      "publishedAt": "2026-06-02T11:41:00.517Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Substack cover images are 1200×630 px but get cropped 9 different ways. This free Figma safe zone template locks your title and logo…"
+    },
+    {
+      "title": "Canva Template: Substack Cover Image Safe Zone (1200×630 → 345×195)",
+      "url": "https://karozieminski.substack.com/p/substack-cover-image-safe-zone-canva-template",
+      "type": "post",
+      "publishedAt": "2026-06-02T11:40:00.952Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Substack cover images are 1200×630 px but get cropped 9 different ways. This free Canva safe zone template locks your title and logo…"
+    },
+    {
+      "title": "I Built a Runaway Subscribe Button. It Brought 70 New Subscribers in 6 Days. Code + Challenge Inside.",
+      "url": "https://karozieminski.substack.com/p/runaway-subscribe-button",
+      "type": "post",
+      "publishedAt": "2026-05-26T14:38:54.871Z",
+      "collections": [
+        "building",
+        "design"
+      ],
+      "description": "I built a subscribe button that dodges your cursor. 20 new subs in 6 days. Full code, GA4 tracking, and the accessibility fixes…"
+    },
+    {
+      "title": "Source Code: The Runaway Subscribe Button",
+      "url": "https://karozieminski.substack.com/p/runaway-subscribe-button-kit",
+      "type": "post",
+      "publishedAt": "2026-05-26T14:33:19.142Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Runaway Subscribe Button Kit by Product with Attitude — drop-in HTML, CSS, JS, React code with GA4 events."
+    },
+    {
+      "title": "Coding Prompts: The Runaway Subscribe Button Prompt",
+      "url": "https://karozieminski.substack.com/p/runaway-subscribe-button-prompt",
+      "type": "post",
+      "publishedAt": "2026-05-26T14:19:19.488Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Paste this prompt into Claude, Cursor, or Lovable. Outputs a working subscribe section with GA4 events, accessibility, and a button that dodges your…"
+    },
+    {
+      "title": "Gemini Omni Flash: Cute Videos, Serious Product Strategy, and the Future of Editable Reality",
+      "url": "https://karozieminski.substack.com/p/gemini-omni-flash-ai-video-editable-reality",
+      "type": "post",
+      "publishedAt": "2026-05-21T23:17:27.636Z",
+      "collections": [
+        "design"
+      ],
+      "description": "A PM read on Gemini Omni Flash, Google’s AI video strategy, world models, 10-second social clips, and what creators need to know about…"
+    },
+    {
+      "title": "What Is A Sandboxed Virtual Machine?",
+      "url": "https://karozieminski.substack.com/p/sandboxed-virtual-machine",
+      "type": "post",
+      "publishedAt": "2026-05-03T06:18:43.148Z",
+      "collections": [
+        "building"
+      ],
+      "description": "A sandboxed virtual machine is a temporary, fenced-in fake computer where AI tools run code without touching your real one. Plain-English guide, 2026."
+    },
+    {
+      "title": "Share Your Best Skills and Prompts Here: Community Skill Swap Tuesday",
+      "url": "https://karozieminski.substack.com/p/community-skill-swap-tuesday-ai-prompts-skills",
+      "type": "post",
+      "publishedAt": "2026-05-01T06:00:00.495Z",
+      "collections": [
+        "design"
+      ],
+      "description": "Share your original AI prompts and Claude Skills with the Product With Attitude community and get a permanent resource page, dofollow backlinks, structured…"
+    },
+    {
+      "title": "Are You a Vibe Coder? Don’t Ship Straight Into the Provider Trap",
+      "url": "https://karozieminski.substack.com/p/eu-ai-act-builders-compliance-native-2026",
+      "type": "post",
+      "publishedAt": "2026-04-29T18:17:52.101Z",
+      "collections": [
+        "building"
+      ],
+      "description": "EU AI Act hits builders August 2, 2026. Here’s the provider trap, the deadlines, the penalties, and a compliance-native checklist you can ship."
+    },
+    {
+      "title": "Claude Design Review: 48-Hour Builder's Test + Hero Prompts",
+      "url": "https://karozieminski.substack.com/p/claude-design-review-prompts-figma",
+      "type": "post",
+      "publishedAt": "2026-04-29T16:54:00.000Z",
+      "collections": [
+        "design"
+      ],
+      "description": "I spent 48 hours testing Claude Design on Opus 4.7. The prompts, the credit traps, and why the \"Figma is dead\" take is…"
+    },
+    {
+      "title": "The Complete Vibe Coding Resource Hub",
+      "url": "https://karozieminski.substack.com/p/vibecoding-resources-hub",
+      "type": "post",
+      "publishedAt": "2026-04-27T21:43:00.000Z",
+      "collections": [
+        "building"
+      ],
+      "description": "The practitioner-tested collection of vibe coding, AI-assisted development resources, PRD prompts, security guides, tool comparisons, code blocks, and community examples for builders shipping…"
+    },
+    {
+      "title": "What AI Builders Are Shipping in the PwA Community Right Now",
+      "url": "https://karozieminski.substack.com/p/ai-builder-community-showcase-2026",
+      "type": "post",
+      "publishedAt": "2026-04-03T05:50:34.243Z",
+      "collections": [
+        "building",
+        "design"
+      ],
+      "description": "Meet the AI builders shipping real projects in the Product with Attitude community. Art, responsible AI, content tools, and open beta calls for…"
+    },
+    {
+      "title": "I Built A Tool Every Substack Writer Needs. And It's Not AI.",
+      "url": "https://karozieminski.substack.com/p/linkswap-substack-backlinks-writers",
+      "type": "post",
+      "publishedAt": "2026-03-19T08:23:09.837Z",
+      "collections": [
+        "design"
+      ],
+      "description": "LinkSwap helps Substack writers swap backlinks the right way. Built on trust, not volume. Why backlinks matter in 2026, what Google penalizes, and…"
+    },
+    {
+      "title": "I Refuse To Build A Trap",
+      "url": "https://karozieminski.substack.com/p/integrity-debt-audit-ai-education-tool-vibe-coded",
+      "type": "post",
+      "publishedAt": "2026-03-05T12:29:41.482Z",
+      "collections": [
+        "building"
+      ],
+      "description": "AI detection tools are failing. Dr. Sam Illingworth built the opposite: a free tool that tells educators where their assessments are weak, not…"
+    },
+    {
+      "title": "I Refuse To Let The AI Decide What My Users Need",
+      "url": "https://karozieminski.substack.com/p/claude-said-no-vibecoder-built-carouselbot-anyway",
+      "type": "post",
+      "publishedAt": "2026-02-20T14:06:31.677Z",
+      "collections": [
+        "building"
+      ],
+      "description": "In this Build with Attitude interview, Karo Zieminski explores negative results and AI failures, how a builder overruled her AI on four product…"
+    },
+    {
+      "title": "I Built You a Valentine’s App in 33 Minutes. (Source Code Inside)",
+      "url": "https://karozieminski.substack.com/p/built-valentines-app-replit-33-minutes-vibe-coding",
+      "type": "post",
+      "publishedAt": "2026-02-13T15:36:45.730Z",
+      "collections": [
+        "building"
+      ],
+      "description": "I built a full-stack Valentine's scratch card game in 33 minutes using Replit. The post took longer. Free source code, tutorial, and what…"
+    },
+    {
+      "title": "I Refuse To Choose Between Ambition And Presence",
+      "url": "https://karozieminski.substack.com/p/ai-vibe-coding-marketplace-shelved",
+      "type": "post",
+      "publishedAt": "2026-02-07T08:55:55.263Z",
+      "collections": [
+        "building"
+      ],
+      "description": "He built GearShare, a peer-to-peer marketplace, using AI tools. Then he shelved it. Not failure. Strategic product thinking under real constraints."
+    },
+    {
+      "title": "I Refuse To Ship Without Understanding Why It Makes Sense",
+      "url": "https://karozieminski.substack.com/p/refuse-ship-without-understanding-ai-why",
+      "type": "post",
+      "publishedAt": "2026-01-22T12:12:58.482Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Meet an engineer who builds AI products with vibe coding but refuses to ship without understanding why. Real stories about product thinking in…"
+    },
+    {
+      "title": "Vibe Coding, But Smarter: The PRD Prompt That Audits Itself For Hallucinations and Failure Modes",
+      "url": "https://karozieminski.substack.com/p/vibecoding-but-smarter-the-prd-prompt",
+      "type": "post",
+      "publishedAt": "2026-01-16T14:09:00.000Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Skip the vibes, start with specs. In this guide, Karo breaks down why a Product Requirements Document (PRD) is the single most important…"
+    },
+    {
+      "title": "Build With Attitude ✊ - An Open Invitation To Vibe Coders Who Care About Building Things That Matter",
+      "url": "https://karozieminski.substack.com/p/build-with-attitude-vibecoding-quality-over-ai-slop",
+      "type": "post",
+      "publishedAt": "2026-01-05T12:20:00.000Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Build With Attitude is a vibecoding series about building with AI, product judgment, trade-offs, and avoiding low-quality AI slop."
+    },
+    {
+      "title": "Build with Attitude: Real AI Builders on the Judgment Calls That Ship Better Products",
+      "url": "https://karozieminski.substack.com/p/build-with-attitude-ai-builder-decisions",
+      "type": "post",
+      "publishedAt": "2026-01-01T21:43:00.000Z",
+      "collections": [
+        "building"
+      ],
+      "description": "A living index of real AI builder decisions — from refusing to ship features you don't understand to knowing when product thinking beats…"
+    },
+    {
+      "title": "Visual ASMR: How to Make Oddly Satisfying Designs With Nano Banana",
+      "url": "https://karozieminski.substack.com/p/visual-asmr-how-to-make-oddly-satisfying-christmas-designs-prompts-nano-banana-hygge-christmas",
+      "type": "post",
+      "publishedAt": "2025-12-03T14:24:19.581Z",
+      "collections": [
+        "design"
+      ],
+      "description": "A step-by-step framework to transform ordinary images into warm, handcrafted holiday aesthetics."
+    },
+    {
+      "title": "How To Product-think When AI Builds At Lightning Speed",
+      "url": "https://karozieminski.substack.com/p/product-thinking-at-the-speed-of-ai-actionable-insights-for-product-managers-builders-founders-vibecoders",
+      "type": "post",
+      "publishedAt": "2025-11-12T13:59:21.389Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Discover why product thinking remains essential as AI builds at lightning speed. Learn directly from successful founders and builders."
+    },
+    {
+      "title": "Vibecoding x Cybersecurity: Survival Guide by the Expert Who Fixes Your Code After You",
+      "url": "https://karozieminski.substack.com/p/vibecoding-cybersecurity-fix-the-7-code-mistakes-leaving-your-startup-wide-open-and-vulnerable-playbook",
+      "type": "post",
+      "publishedAt": "2025-11-03T13:13:07.295Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Fix the 7 code mistakes leaving your startup wide open. Learn the security moves top AI devs wish they knew sooner."
+    },
+    {
+      "title": "The Indie Builder Economy on Substack: Creators Becoming Product Companies",
+      "url": "https://karozieminski.substack.com/p/substack-indie-builder-economy-2025-product-hunt-creator-earnings-building-in-public-builder-community",
+      "type": "post",
+      "publishedAt": "2025-10-28T13:54:38.058Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Forget subscriptions. Substack's real economy is indie builders earning $150K/month from products. The Most Comprehensive Analysis of Substack Product Ecosystem."
+    },
+    {
+      "title": "The Ultimate Vibecoding Guide From Builders Who've Shipped",
+      "url": "https://karozieminski.substack.com/p/vibecoding-tips-the-ultimate-collection",
+      "type": "post",
+      "publishedAt": "2025-10-11T13:35:07.229Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Unlock expert Vibecoding tips for AI builders! Learn how to go beyond prototypes, build and launch standout AI products, and grow your community."
+    },
+    {
+      "title": "Vibe coding, Spec-driven, And The New AI Development Lexicon: A Definitive Guide for Modern Product Builders",
+      "url": "https://karozieminski.substack.com/p/vibecoding-spec-driven-and-the-new",
+      "type": "post",
+      "publishedAt": "2025-09-22T16:08:54.903Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Let's define these terms once and for all."
+    },
+    {
+      "title": "Where To Find Emerging Product Voices on Substack in 2025",
+      "url": "https://karozieminski.substack.com/p/where-to-find-emerging-product-voices",
+      "type": "post",
+      "publishedAt": "2025-08-31T16:53:45.230Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Discover the best product management blogs and newsletters of 2025—curated from Substack’s builders and thinkers. A hand-picked list of trusted product voices writing…"
+    },
+    {
+      "title": "Behind the Scenes: Why PMs Are Vibecoding Real Products",
+      "url": "https://karozieminski.substack.com/p/vibecoding-pms-a-movement-you-dont",
+      "type": "post",
+      "publishedAt": "2025-08-21T12:45:59.570Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Vibecoding is the PM superpower of 2025: build apps with AI prompts, speed feedback loops, and join a growing movement of product builders."
+    },
+    {
+      "title": "Top Vibecoding Reads (July 2025)",
+      "url": "https://karozieminski.substack.com/p/julys-top-vibecoding-reads",
+      "type": "post",
+      "publishedAt": "2025-08-05T14:36:24.900Z",
+      "collections": [
+        "building"
+      ],
+      "description": "No code, no funding, no problem: curiosity now builds more than credentials ever could."
+    },
+    {
+      "title": "Is Your Replit Looping? This Will Help.",
+      "url": "https://karozieminski.substack.com/p/is-your-replit-looping-this-will",
+      "type": "post",
+      "publishedAt": "2025-07-21T13:35:02.188Z",
+      "collections": [
+        "building"
+      ],
+      "description": "The Replit agent celebrates fake fixes, loops on regressions, and won't warn you. Here are the two prompts (anti-regression + diagnostic) I now…"
+    },
+    {
+      "title": "I Broke Replit",
+      "url": "https://karozieminski.substack.com/p/i-broke-replit-so-you-dont-have-to",
+      "type": "post",
+      "publishedAt": "2025-07-14T15:59:43.000Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Vibecoding Guides: Behind the scenes of StackShelf: product fails, debugging in Replit, and how Substack creators finally got a shelf worth sharing. By…"
+    },
+    {
+      "title": "How I Ended Up Building a Peer-Peer Marketplace For Substack",
+      "url": "https://karozieminski.substack.com/p/how-i-ended-up-building-a-digital",
+      "type": "post",
+      "publishedAt": "2025-05-25T14:23:47.856Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Best marketplace for Substack creators. Find books, products, templates, frameworks and much more! Free to browse. Indie publishing."
+    },
+    {
+      "title": "19 Product Team Lessons in 4 Minutes",
+      "url": "https://karozieminski.substack.com/p/20-product-team-lessons-in-4-minutes",
+      "type": "post",
+      "publishedAt": "2025-04-13T16:41:43.831Z",
+      "collections": [
+        "building"
+      ],
+      "description": "Not best practices. Just what actually works in product teams - in bullet points."
+    },
+    {
+      "title": "User Personas are Dead: AI-Powered User Models for 2026 and Beyond",
+      "url": "https://karozieminski.substack.com/p/user-personas-are-dead-ai-powered",
+      "type": "post",
+      "publishedAt": "2025-04-06T15:06:53.813Z",
+      "collections": [
+        "building"
+      ],
+      "description": "What replaces user personas in 2025? A PM’s guide to AI-powered, behavior-based, and empathy-fueled product strategy."
+    },
+    {
+      "title": "32 Free Product Design Skills for ChatGPT Work",
+      "url": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "type": "page",
+      "description": "Copy-ready workflows for product designers and PMs, from framing UX problems and testing prototypes to handing designs to engineering and measuring launch impact."
+    },
+    {
+      "title": "Design Prompt: Conceptual Diptych, What We See / What It Means",
+      "url": "https://karozieminski.substack.com/p/chatgpt-photo-to-science-poster-prompt",
+      "type": "page",
+      "description": "Turn a photo into a two-panel science poster in ChatGPT, pairing the original image with an annotated explanation."
+    },
+    {
+      "title": "How to Read AI Model Benchmarks (Infographic)",
+      "url": "https://karozieminski.substack.com/p/ai-model-benchmarks-infographic",
+      "type": "resource",
+      "description": "Learn how to read AI benchmark scores, compare test setups and shortlist models before evaluating them on your own tasks."
+    },
+    {
+      "title": "Best AI Prompt Library for Busy Professionals: How to Pick One That Works (2027)",
+      "url": "https://karozieminski.substack.com/p/best-ai-prompt-library-for-busy-professionals",
+      "type": "resource",
+      "description": "Compare AI prompt libraries for ChatGPT, Claude and Gemini with a six-point rubric for judging how useful their prompts are."
+    },
+    {
+      "title": "Frame the Product Opportunity",
+      "url": "https://karozieminski.substack.com/p/frame-product-opportunity-skill-chatgpt-work",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 1
+    },
+    {
+      "title": "Map a Customer Journey Across Channels",
+      "url": "https://karozieminski.substack.com/p/customer-journey-map-chatgpt-work",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 2
+    },
+    {
+      "title": "Choose HEART Metrics for a Product Change",
+      "url": "https://karozieminski.substack.com/p/heart-metrics-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 3
+    },
+    {
+      "title": "Write Principles That Resolve Design Tradeoffs",
+      "url": "https://karozieminski.substack.com/p/product-design-principles-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 4
+    },
+    {
+      "title": "Compare Competing Design Directions",
+      "url": "https://karozieminski.substack.com/p/compare-competing-design-directions-skill-chatgpt-work",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 5
+    },
+    {
+      "title": "Explain Why a Design Was Chosen",
+      "url": "https://karozieminski.substack.com/p/design-rationale-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 6
+    },
+    {
+      "title": "Trace the History of Design Decisions",
+      "url": "https://karozieminski.substack.com/p/design-decision-log-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 7
+    },
+    {
+      "title": "Turn a Design System into Build Rules",
+      "url": "https://karozieminski.substack.com/p/design-system-build-rules-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 8
+    },
+    {
+      "title": "Give a Design Agent Product Context",
+      "url": "https://karozieminski.substack.com/p/product-context-for-ai-design-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 9
+    },
+    {
+      "title": "Map Task Branches and Recovery",
+      "url": "https://karozieminski.substack.com/p/map-user-task-branches-and-recovery-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 10
+    },
+    {
+      "title": "Write UX Microcopy for UI States",
+      "url": "https://karozieminski.substack.com/p/write-ux-microcopy-for-ui-states-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 11
+    },
+    {
+      "title": "Specify What Happens in Each UI State",
+      "url": "https://karozieminski.substack.com/p/specify-interface-states-and-recovery-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 12
+    },
+    {
+      "title": "Choose the Smallest Prototype Worth Testing",
+      "url": "https://karozieminski.substack.com/p/scope-a-testable-product-prototype-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 13
+    },
+    {
+      "title": "Plan the Interactive Prototype Build",
+      "url": "https://karozieminski.substack.com/p/plan-an-interactive-prototype-build-chatgpt-work-skill",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 14
+    },
+    {
+      "title": "Check the Prototype Before Sharing",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-check-prototype-readiness-before-sharing",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 15
+    },
+    {
+      "title": "Define What Ready Means at Each Design Stage",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-define-design-acceptance-criteria",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 16
+    },
+    {
+      "title": "Review Your Own Design Before Critique",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-review-your-own-design",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 17
+    },
+    {
+      "title": "Find and Retest Accessibility Barriers",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-audit-interface-accessibility",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 18
+    },
+    {
+      "title": "Find the Parts Any Brand Could Ship",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-find-generic-design-patterns",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 19
+    },
+    {
+      "title": "Give the Design Critique One Question",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-focus-a-design-critique-session",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 20
+    },
+    {
+      "title": "Turn Critique Comments into Work Items",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-turn-critique-comments",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 21
+    },
+    {
+      "title": "Write Tasks That Reveal Usability Problems",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-write-neutral-usability-test-tasks",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 22
+    },
+    {
+      "title": "Make Research Sessions Accessible",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-adapt-accessible-research-sessions",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 23
+    },
+    {
+      "title": "Turn Session Observations into Findings",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-synthesize-usability-session-evidence",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 24
+    },
+    {
+      "title": "Specify the Behavior Behind the Screens",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-design-to-development-handoff-spec",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 25
+    },
+    {
+      "title": "Document Changes to Shared Components",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-design-system-component-release-notes",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 26
+    },
+    {
+      "title": "Prioritize Unresolved UX Problems",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-prioritize-ux-debt-with-evidence",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 27
+    },
+    {
+      "title": "Build a Deck for a Design Decision",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-design-decision-review-deck",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 28
+    },
+    {
+      "title": "Track Stakeholder Feedback and Disagreements",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-track-stakeholder-feedback",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 29
+    },
+    {
+      "title": "Challenge a Design Request with Evidence",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-challenge-design-request-with-evidence",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 30
+    },
+    {
+      "title": "Measure What Changed After Launch",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-measure-post-launch-design-impact",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 31
+    },
+    {
+      "title": "Build a Portfolio Case from Your Decisions",
+      "url": "https://karozieminski.substack.com/p/chatgpt-skill-write-product-design-portfolio-case-study",
+      "type": "page",
+      "collectionUrl": "https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work",
+      "order": 32
+    }
+  ],
+  "coverage": {
+    "checkedOn": "2026-12-10",
+    "newsletterCollections": {
+      "building": {
+        "cursorExhausted": true,
+        "posts": 31
+      },
+      "design": {
+        "cursorExhausted": true,
+        "posts": 21
+      },
+      "seo": {
+        "cursorExhausted": true,
+        "posts": 5
+      }
+    },
+    "pages": "Selected recently published relevant pages and the 32 individual skills in the public collection."
+  }
+}
