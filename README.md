@@ -121,6 +121,7 @@ Find original AI search experiments and practical SEO guides for Substack writer
 
 ### Recent Substack pages and resources
 
+- [Fine Detail Image Prompts: Coloured Pencil Wildlife on Warm Paper](https://karozieminski.substack.com/p/chatgpt-coloured-pencil-wildlife-image-prompt) · A reusable ChatGPT image prompt for creating realistic, spectacular wildlife illustrations on warm, textured paper.
 - [32 Free Product Design Skills for ChatGPT Work](https://karozieminski.substack.com/p/free-product-design-skills-chatgpt-work) · Copy-ready workflows for product designers and PMs, from framing UX problems and testing prototypes to handing designs to engineering and measuring launch impact.
 
 <details>
