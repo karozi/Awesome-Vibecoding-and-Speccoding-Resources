@@ -23,6 +23,30 @@
   },
   "entries": [
     {
+      "title": "Product with Attitude Perks: 2027 paid membership",
+      "url": "https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts",
+      "type": "post",
+      "publishedAt": "2026-12-22",
+      "datePrecision": "day",
+      "collections": [
+        "design"
+      ],
+      "description": "A guide to Product with Attitude’s paid-member tools, newsletter offers and community benefits. Check the original post for current offers.",
+      "access": "paid"
+    },
+    {
+      "title": "Your Substack About Page, but Make It a Zine Magazine. You've Got 15 Minutes",
+      "url": "https://karozieminski.substack.com/p/substack-about-page-zine-claude",
+      "type": "post",
+      "publishedAt": "2026-12-15",
+      "datePrecision": "day",
+      "collections": [
+        "design"
+      ],
+      "description": "Turn a Substack About page into an interactive zine magazine with Claude.",
+      "access": "paid"
+    },
+    {
       "title": "How and Why to Build Your Design System With ChatGPT Work",
       "url": "https://karozieminski.substack.com/p/chatgpt-work-design-system",
       "type": "post",
@@ -822,6 +846,20 @@
         "posts": 5
       }
     },
-    "pages": "Selected recently published relevant pages and the 32 individual skills in the public collection."
+    "pages": "Selected recently published relevant pages and the 32 individual skills in the public collection.",
+    "incrementalUpdates": {
+      "checkedOn": "2026-12-23",
+      "design": {
+        "verifiedNewLinks": 2,
+        "source": "https://karozieminski.substack.com/t/design",
+        "complete": false
+      },
+      "building": {
+        "complete": false
+      },
+      "seo": {
+        "complete": false
+      }
+    }
   }
 }
