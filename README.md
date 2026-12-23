@@ -87,6 +87,8 @@ Build AI products with vibe coding and spec-driven development. Find practical g
 
 Find AI-ready design systems, UI patterns, visual inspiration, prototype checks and Substack cover templates. Start with the bookmarks guide if you need better references before you design.
 
+- [Product with Attitude Perks: 2027 paid membership](https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts) (2026-12-22) · A guide to Product with Attitude’s paid-member tools, newsletter offers and community benefits. Check the original post for current offers.
+- [Your Substack About Page, but Make It a Zine Magazine. You've Got 15 Minutes](https://karozieminski.substack.com/p/substack-about-page-zine-claude) (2026-12-15) · Turn a Substack About page into an interactive zine magazine with Claude.
 - [What’s in My Bookmarks? The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder and Writer](https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks) (2026-11-30) · A curated list of design inspiration websites for builders and writers, covering web design, book covers, illustration, film, animation and games.
 - [How and Why to Build Your Design System With ChatGPT Work](https://karozieminski.substack.com/p/chatgpt-work-design-system) (2026-12-03) · Build an AI-ready design system with ChatGPT Work, no code: three-layer design tokens, component states, WCAG 2.2 AA, an HTML preview, and a…
 - [OpenAI Dots Might Be the Biggest Deal for AI Beginners Since ChatGPT Itself.](https://karozieminski.substack.com/p/openai-dots-friction-dividend) (2026-10-29) · OpenAI Dots make AI agents feel easy for beginners. But they hide their reasoning, and that might get in the way of learning.…
